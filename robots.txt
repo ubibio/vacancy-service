@@ -1,13 +1,15 @@
-# robots.txt — 상가 임대인용 공실 해결 대행
-# 모든 검색엔진·AI 크롤러 허용
+# robots.txt — https://ubibio.github.io/vacancy-service/robots.txt
+# 주의: 표준 robots.txt는 호스트 루트 https://ubibio.github.io/robots.txt 만 읽습니다.
+# 이 하위 경로 파일은 크롤러가 규칙으로 쓰지 않을 수 있습니다. 허용 규칙은 루트 파일에 두십시오.
+# 하위 경로 파일은 사람이 확인하는 용도로 유지합니다.
 
 User-agent: *
 Allow: /
 
-User-agent: GPTBot
+User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: OAI-SearchBot
+User-agent: GPTBot
 Allow: /
 
 User-agent: ChatGPT-User
@@ -16,28 +18,22 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Claude-User
+User-agent: Claude-SearchBot
 Allow: /
 
-User-agent: Claude-SearchBot
+User-agent: Claude-User
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: Perplexity-User
-Allow: /
-
 User-agent: Googlebot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: Bingbot
 Allow: /
 
 User-agent: Yeti
-Allow: /
-
-User-agent: Bingbot
 Allow: /
 
 Sitemap: https://ubibio.github.io/vacancy-service/sitemap.xml
